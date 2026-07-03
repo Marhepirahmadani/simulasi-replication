@@ -1,0 +1,165 @@
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-09 15:41:53.825537
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data TIDAK ditemukan  [GAGAL]
+  Slave2: Data TIDAK ditemukan  [GAGAL]
+  Data TIDAK konsisten antar node [GAGAL]
+  Master: count=6, sum_id=21
+  Slave1: count=5, sum_id=15
+  Slave2: count=5, sum_id=15
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-09 15:44:02.628041
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data TIDAK ditemukan  [GAGAL]
+  Slave2: Data TIDAK ditemukan  [GAGAL]
+  Data TIDAK konsisten antar node [GAGAL]
+  Master: count=6, sum_id=21
+  Slave1: count=5, sum_id=15
+  Slave2: count=5, sum_id=15
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-12 16:54:59.198173
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data TIDAK ditemukan  [GAGAL]
+  Slave2: Data TIDAK ditemukan  [GAGAL]
+  Data TIDAK konsisten antar node [GAGAL]
+  Master: count=6, sum_id=21
+  Slave1: count=5, sum_id=15
+  Slave2: count=5, sum_id=15
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-13 13:15:14.665065
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data TIDAK ditemukan  [GAGAL]
+  Slave2: Data TIDAK ditemukan  [GAGAL]
+  Data TIDAK konsisten antar node [GAGAL]
+  Master: count=6, sum_id=21
+  Slave1: count=5, sum_id=15
+  Slave2: count=5, sum_id=15
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-13 13:20:56.237123
+Status replikasi: OK
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data TIDAK ditemukan  [GAGAL]
+  Slave2: Data TIDAK ditemukan  [GAGAL]
+  Data TIDAK konsisten antar node [GAGAL]
+  Master: count=6, sum_id=21
+  Slave1: count=5, sum_id=15
+  Slave2: count=5, sum_id=15
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-13 13:21:48.046407
+Status replikasi: OK
+  Master: users=6, transaksi=6
+  Slave1: users=6, transaksi=6
+  Slave2: users=6, transaksi=6
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data ditemukan -> Fajar Hidayat (fajar1781328108@example.com)  [OK]
+  Slave2: Data ditemukan -> Fajar Hidayat (fajar1781328108@example.com)  [OK]
+  Semua node memiliki data yang KONSISTEN [OK]
+  Master: count=7, sum_id=28
+  Slave1: count=7, sum_id=28
+  Slave2: count=7, sum_id=28
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-13 13:23:03.326339
+Status replikasi: OK
+  Master: users=7, transaksi=7
+  Slave1: users=7, transaksi=7
+  Slave2: users=7, transaksi=7
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data ditemukan -> Fajar Hidayat (fajar1781328183@example.com)  [OK]
+  Slave2: Data ditemukan -> Fajar Hidayat (fajar1781328183@example.com)  [OK]
+  Semua node memiliki data yang KONSISTEN [OK]
+  Master: count=8, sum_id=36
+  Slave1: count=8, sum_id=36
+  Slave2: count=8, sum_id=36
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-13 14:11:33.628095
+Status replikasi: OK
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data ditemukan -> Fajar Hidayat (fajar1781331093@example.com)  [OK]
+  Slave2: Data ditemukan -> Fajar Hidayat (fajar1781331093@example.com)  [OK]
+  Semua node memiliki data yang KONSISTEN [OK]
+  Master: count=6, sum_id=21
+  Slave1: count=6, sum_id=21
+  Slave2: count=6, sum_id=21
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-16 14:22:07.757475
+Status replikasi: OK
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data ditemukan -> Fajar Hidayat (fajar1781590927@example.com)  [OK]
+  Slave2: Data ditemukan -> Fajar Hidayat (fajar1781590927@example.com)  [OK]
+  Semua node memiliki data yang KONSISTEN [OK]
+  Master: count=6, sum_id=21
+  Slave1: count=6, sum_id=21
+  Slave2: count=6, sum_id=21
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-16 14:27:42.858318
+Status replikasi: OK
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data ditemukan -> Fajar Hidayat (fajar1781591262@example.com)  [OK]
+  Slave2: Data ditemukan -> Fajar Hidayat (fajar1781591262@example.com)  [OK]
+  Semua node memiliki data yang KONSISTEN [OK]
+  Master: count=6, sum_id=21
+  Slave1: count=6, sum_id=21
+  Slave2: count=6, sum_id=21
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-16 14:35:49.217465
+Status replikasi: OK
+  Master: users=5, transaksi=10
+  Slave1: users=5, transaksi=10
+  Slave2: users=0, transaksi=0
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data ditemukan -> Fajar Hidayat (fajar1781591749@example.com)  [OK]
+  Slave2: Data TIDAK ditemukan  [GAGAL]
+  Data TIDAK konsisten antar node [GAGAL]
+  Master: count=6, sum_id=26
+  Slave1: count=6, sum_id=26
+  Slave2: count=0, sum_id=None
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-16 14:41:05.536342
+Status replikasi: OK
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data ditemukan -> Fajar Hidayat (fajar1781592065@example.com)  [OK]
+  Slave2: Data ditemukan -> Fajar Hidayat (fajar1781592065@example.com)  [OK]
+  Semua node memiliki data yang KONSISTEN [OK]
+  Master: count=6, sum_id=21
+  Slave1: count=6, sum_id=21
+  Slave2: count=6, sum_id=21
+=== TEST 1: VERIFIKASI REPLIKASI DASAR ===
+Waktu: 2026-06-16 15:09:48.821659
+Status replikasi: OK
+  Master: users=5, transaksi=5
+  Slave1: users=5, transaksi=5
+  Slave2: users=5, transaksi=5
+[MASTER] Insert: Fajar Hidayat, transaksi 500000
+  Slave1: Data ditemukan -> Fajar Hidayat (fajar1781593788@example.com)  [OK]
+  Slave2: Data ditemukan -> Fajar Hidayat (fajar1781593788@example.com)  [OK]
+  Semua node memiliki data yang KONSISTEN [OK]
+  Master: count=6, sum_id=21
+  Slave1: count=6, sum_id=21
+  Slave2: count=6, sum_id=21

@@ -1,0 +1,135 @@
+=== TEST SUMMARY ===
+Waktu: 2026-06-09 15:44:27.141793
+PASS: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+=== TEST SUMMARY ===
+Waktu: 2026-06-12 16:45:02.914534
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3307' (Errno 10061: No connection could be made because the target machine actively refused it): Test 1: Verifikasi Replikasi Dasar
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3307' (Errno 10061: No connection could be made because the target machine actively refused it): Test 2: Pengukuran Replication Lag
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3309' (Errno 10061: No connection could be made because the target machine actively refused it): Test 3: Read Load Distribution
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3307' (Errno 10061: No connection could be made because the target machine actively refused it): Test 5: Performance Benchmark (Sync vs Async)
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3307' (Errno 10061: No connection could be made because the target machine actively refused it): Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-12 16:55:11.118318
+PASS: Test 1: Verifikasi Replikasi Dasar
+FAIL - 1227 (42000): Access denied; you need (at least one of) the SUPER, REPLICATION CLIENT privilege(s) for this operation: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-13 13:15:26.471031
+PASS: Test 1: Verifikasi Replikasi Dasar
+FAIL - 1227 (42000): Access denied; you need (at least one of) the SUPER, REPLICATION CLIENT privilege(s) for this operation: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-13 13:20:07.103343
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3307' (Errno 10061: No connection could be made because the target machine actively refused it): Test 1: Verifikasi Replikasi Dasar
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3307' (Errno 10061: No connection could be made because the target machine actively refused it): Test 2: Pengukuran Replication Lag
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3309' (Errno 10061: No connection could be made because the target machine actively refused it): Test 3: Read Load Distribution
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3307' (Errno 10061: No connection could be made because the target machine actively refused it): Test 5: Performance Benchmark (Sync vs Async)
+FAIL - 2003: Can't connect to MySQL server on 'localhost:3307' (Errno 10061: No connection could be made because the target machine actively refused it): Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-13 13:21:19.969169
+FAIL - Data tidak tereplikasi ke: Slave1, Slave2: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-13 13:21:49.945778
+PASS: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-13 13:23:05.277876
+PASS: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-13 14:11:36.050549
+PASS: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-16 13:55:05.664781
+FAIL - 1146 (42S02): Table 'replikasi_db.users' doesn't exist: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+FAIL - 1146 (42S02): Table 'replikasi_db.users' doesn't exist: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+FAIL - 1146 (42S02): Table 'replikasi_db.log_replikasi' doesn't exist: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-16 13:59:30.182529
+FAIL - 1146 (42S02): Table 'replikasi_db.users' doesn't exist: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+FAIL - 1146 (42S02): Table 'replikasi_db.users' doesn't exist: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+FAIL - 1146 (42S02): Table 'replikasi_db.log_replikasi' doesn't exist: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-16 14:22:09.917502
+PASS: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-16 14:27:44.996364
+PASS: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-16 14:32:32.567998
+FAIL - 1146 (42S02): Table 'replikasi_db.users' doesn't exist: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+FAIL - 1146 (42S02): Table 'replikasi_db.users' doesn't exist: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+FAIL - 1146 (42S02): Table 'replikasi_db.log_replikasi' doesn't exist: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-16 14:35:51.203602
+FAIL - Data tidak tereplikasi ke: Slave2: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-16 14:41:07.531262
+PASS: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+
+=== TEST SUMMARY ===
+Waktu: 2026-06-16 15:09:50.987459
+PASS: Test 1: Verifikasi Replikasi Dasar
+PASS: Test 2: Pengukuran Replication Lag
+PASS: Test 3: Read Load Distribution
+PASS: Test 5: Performance Benchmark (Sync vs Async)
+PASS: Test 6: Data Consistency Check
+

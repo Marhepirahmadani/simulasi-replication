@@ -1,0 +1,74 @@
+services:
+  master:
+    image: mysql:8.0
+    container_name: mysql-master
+    hostname: master
+    ports:
+      - "3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: replikasi_db
+      MYSQL_USER: repl_user
+      MYSQL_PASSWORD: repl_pass
+    volumes:
+      - ./master/my.cnf:/etc/mysql/conf.d/my.cnf
+      - ./master/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - repl-network
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-prootpass"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  slave1:
+    image: mysql:8.0
+    container_name: mysql-slave1
+    hostname: slave1
+    ports:
+      - "3308:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: replikasi_db
+      MYSQL_USER: repl_user
+      MYSQL_PASSWORD: repl_pass
+    volumes:
+      - ./slave1/my.cnf:/etc/mysql/conf.d/my.cnf
+    networks:
+      - repl-network
+    depends_on:
+      master:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-prootpass"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  slave2:
+    image: mysql:8.0
+    container_name: mysql-slave2
+    hostname: slave2
+    ports:
+      - "3309:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: replikasi_db
+      MYSQL_USER: repl_user
+      MYSQL_PASSWORD: repl_pass
+    volumes:
+      - ./slave2/my.cnf:/etc/mysql/conf.d/my.cnf
+    networks:
+      - repl-network
+    depends_on:
+      master:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-prootpass"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+networks:
+  repl-network:
+    driver: bridge

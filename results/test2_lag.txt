@@ -1,0 +1,168 @@
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-09 15:42:26.132989
+Master binlog: ('binlog.000002', 13362, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: TIDAK TEREPLIKASI
+  Percobaan 2: TIDAK TEREPLIKASI
+  Percobaan 3: TIDAK TEREPLIKASI
+  Percobaan 4: TIDAK TEREPLIKASI
+  Percobaan 5: TIDAK TEREPLIKASI
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-09 15:43:08.025977
+Master binlog: ('binlog.000002', 24352, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: TIDAK TEREPLIKASI
+  Percobaan 2: TIDAK TEREPLIKASI
+  Percobaan 3: TIDAK TEREPLIKASI
+  Percobaan 4: TIDAK TEREPLIKASI
+  Percobaan 5: TIDAK TEREPLIKASI
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-09 15:44:12.874370
+Master binlog: ('binlog.000002', 37283, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: TIDAK TEREPLIKASI (timeout 2 detik)
+  Percobaan 2: TIDAK TEREPLIKASI (timeout 2 detik)
+  Percobaan 3: TIDAK TEREPLIKASI (timeout 2 detik)
+  Percobaan 4: TIDAK TEREPLIKASI (timeout 2 detik)
+  Percobaan 5: TIDAK TEREPLIKASI (timeout 2 detik)
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-13 13:21:06.541435
+Master binlog: ('binlog.000002', 3703, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: TIDAK TEREPLIKASI (timeout 2 detik)
+  Percobaan 2: TIDAK TEREPLIKASI (timeout 2 detik)
+  Percobaan 3: TIDAK TEREPLIKASI (timeout 2 detik)
+  Percobaan 4: TIDAK TEREPLIKASI (timeout 2 detik)
+  Percobaan 5: TIDAK TEREPLIKASI (timeout 2 detik)
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-13 13:21:48.296146
+Master binlog: ('binlog.000002', 13045, '', '', '')
+  Seconds_Behind_Master: 1 detik
+  Percobaan 1: lag = 13.81 ms
+  Percobaan 2: lag = 12.44 ms
+  Percobaan 3: lag = 12.68 ms
+  Percobaan 4: lag = 12.56 ms
+  Percobaan 5: lag = 12.56 ms
+
+  Rata-rata replication lag: 12.8105 detik
+  Replication lag maksimum: 13.8104 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-13 13:23:03.579749
+Master binlog: ('binlog.000002', 22387, '', '', '')
+  Seconds_Behind_Master: 1 detik
+  Percobaan 1: lag = 13.84 ms
+  Percobaan 2: lag = 12.78 ms
+  Percobaan 3: lag = 12.46 ms
+  Percobaan 4: lag = 12.10 ms
+  Percobaan 5: lag = 13.36 ms
+
+  Rata-rata replication lag: 12.9051 detik
+  Replication lag maksimum: 13.8390 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-13 14:11:33.970209
+Master binlog: ('binlog.000002', 3420, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: lag = 14.22 ms
+  Percobaan 2: lag = 12.35 ms
+  Percobaan 3: lag = 12.59 ms
+  Percobaan 4: lag = 13.32 ms
+  Percobaan 5: lag = 13.13 ms
+
+  Rata-rata replication lag: 13.1218 detik
+  Replication lag maksimum: 14.2207 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-16 13:55:04.089592
+Master binlog: ('binlog.000002', 2744, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: lag = 16.31 ms
+  Percobaan 2: lag = 13.85 ms
+  Percobaan 3: lag = 13.78 ms
+  Percobaan 4: lag = 13.39 ms
+  Percobaan 5: lag = 12.78 ms
+
+  Rata-rata replication lag: 14.0219 detik
+  Replication lag maksimum: 16.3100 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-16 13:59:28.642568
+Master binlog: ('binlog.000002', 2744, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: lag = 16.55 ms
+  Percobaan 2: lag = 13.77 ms
+  Percobaan 3: lag = 13.52 ms
+  Percobaan 4: lag = 13.72 ms
+  Percobaan 5: lag = 13.43 ms
+
+  Rata-rata replication lag: 14.1984 detik
+  Replication lag maksimum: 16.5541 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-16 14:22:08.028097
+Master binlog: ('binlog.000002', 3667, '', '', '')
+  Seconds_Behind_Master: 1 detik
+  Percobaan 1: lag = 13.53 ms
+  Percobaan 2: lag = 12.89 ms
+  Percobaan 3: lag = 13.06 ms
+  Percobaan 4: lag = 12.13 ms
+  Percobaan 5: lag = 12.80 ms
+
+  Rata-rata replication lag: 12.8808 detik
+  Replication lag maksimum: 13.5303 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-16 14:27:43.147444
+Master binlog: ('binlog.000002', 3667, '', '', '')
+  Seconds_Behind_Master: 1 detik
+  Percobaan 1: lag = 14.07 ms
+  Percobaan 2: lag = 12.46 ms
+  Percobaan 3: lag = 12.46 ms
+  Percobaan 4: lag = 12.50 ms
+  Percobaan 5: lag = 12.77 ms
+
+  Rata-rata replication lag: 12.8545 detik
+  Replication lag maksimum: 14.0676 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-16 14:32:31.324087
+Master binlog: ('binlog.000002', 2980, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: lag = 14.05 ms
+  Percobaan 2: lag = 12.57 ms
+  Percobaan 3: lag = 12.60 ms
+  Percobaan 4: lag = 12.94 ms
+  Percobaan 5: lag = 13.16 ms
+
+  Rata-rata replication lag: 13.0628 detik
+  Replication lag maksimum: 14.0541 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-16 14:35:49.474220
+Master binlog: ('binlog.000002', 14191, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: lag = 13.53 ms
+  Percobaan 2: lag = 12.04 ms
+  Percobaan 3: lag = 12.64 ms
+  Percobaan 4: lag = 12.52 ms
+  Percobaan 5: lag = 12.53 ms
+
+  Rata-rata replication lag: 12.6523 detik
+  Replication lag maksimum: 13.5322 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-16 14:41:05.795120
+Master binlog: ('binlog.000002', 3667, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: lag = 14.13 ms
+  Percobaan 2: lag = 13.01 ms
+  Percobaan 3: lag = 12.51 ms
+  Percobaan 4: lag = 12.57 ms
+  Percobaan 5: lag = 12.56 ms
+
+  Rata-rata replication lag: 12.9555 detik
+  Replication lag maksimum: 14.1318 detik
+=== TEST 2: REPLICATION LAG ===
+Waktu: 2026-06-16 15:09:49.108085
+Master binlog: ('binlog.000002', 3667, '', '', '')
+  Seconds_Behind_Master: 0 detik
+  Percobaan 1: lag = 14.44 ms
+  Percobaan 2: lag = 12.73 ms
+  Percobaan 3: lag = 12.56 ms
+  Percobaan 4: lag = 12.67 ms
+  Percobaan 5: lag = 13.56 ms
+
+  Rata-rata replication lag: 13.1901 detik
+  Replication lag maksimum: 14.4370 detik

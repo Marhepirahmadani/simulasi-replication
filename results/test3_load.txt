@@ -1,0 +1,375 @@
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-09 15:41:56.007071
+    master: 6 rows, 1.60 ms
+    slave1: 6 rows, 1.62 ms
+    slave2: 6 rows, 1.10 ms
+    master: 6 rows, 2.10 ms
+    slave1: 6 rows, 2.10 ms
+    slave2: 6 rows, 1.57 ms
+    master: 1 rows, 1.06 ms
+    slave1: 1 rows, 2.13 ms
+    slave2: 1 rows, 1.06 ms
+    master: 1 rows, 1.22 ms
+    slave1: 1 rows, 1.57 ms
+    slave2: 1 rows, 1.06 ms
+    master: 5 rows, 2.69 ms
+    slave1: 5 rows, 3.22 ms
+    slave2: 5 rows, 2.15 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.73 ms
+  slave1: 2.13 ms
+  slave2: 1.39 ms
+
+  Rasio beban Master:Slave = 1:0.99
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-09 15:42:41.605016
+    master: 6 rows, 2.11 ms
+    slave1: 6 rows, 2.11 ms
+    slave2: 6 rows, 2.11 ms
+    master: 6 rows, 1.61 ms
+    slave1: 6 rows, 1.61 ms
+    slave2: 6 rows, 1.08 ms
+    master: 1 rows, 1.05 ms
+    slave1: 1 rows, 1.05 ms
+    slave2: 1 rows, 2.10 ms
+    master: 1 rows, 1.23 ms
+    slave1: 1 rows, 1.23 ms
+    slave2: 1 rows, 0.71 ms
+    master: 5 rows, 1.58 ms
+    slave1: 5 rows, 1.58 ms
+    slave2: 5 rows, 1.58 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.51 ms
+  slave1: 1.51 ms
+  slave2: 1.52 ms
+
+  Rasio beban Master:Slave = 1:1.00
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-09 15:43:34.280023
+    master: 5 rows, 1.11 ms
+    slave1: 5 rows, 2.16 ms
+    slave2: 5 rows, 1.60 ms
+    master: 5 rows, 1.61 ms
+    slave1: 5 rows, 1.05 ms
+    slave2: 5 rows, 2.14 ms
+    master: 1 rows, 1.16 ms
+    slave1: 1 rows, 1.16 ms
+    slave2: 1 rows, 1.16 ms
+    master: 1 rows, 1.07 ms
+    slave1: 1 rows, 1.06 ms
+    slave2: 1 rows, 1.58 ms
+    master: 4 rows, 3.17 ms
+    slave1: 4 rows, 2.62 ms
+    slave2: 4 rows, 1.06 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.62 ms
+  slave1: 1.61 ms
+  slave2: 1.51 ms
+
+  Rasio beban Master:Slave = 1:1.04
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-09 15:44:25.057025
+    master: 6 rows, 2.12 ms
+    slave1: 6 rows, 1.04 ms
+    slave2: 6 rows, 1.06 ms
+    master: 6 rows, 2.15 ms
+    slave1: 6 rows, 2.15 ms
+    slave2: 6 rows, 4.28 ms
+    master: 1 rows, 1.59 ms
+    slave1: 1 rows, 1.59 ms
+    slave2: 1 rows, 1.61 ms
+    master: 1 rows, 1.07 ms
+    slave1: 1 rows, 1.60 ms
+    slave2: 1 rows, 1.07 ms
+    master: 5 rows, 1.62 ms
+    slave1: 5 rows, 2.14 ms
+    slave2: 5 rows, 2.14 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.71 ms
+  slave1: 1.70 ms
+  slave2: 2.03 ms
+
+  Rasio beban Master:Slave = 1:0.92
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-12 16:55:09.399931
+    master: 6 rows, 1.11 ms
+    slave1: 6 rows, 2.73 ms
+    slave2: 6 rows, 1.65 ms
+    master: 6 rows, 1.62 ms
+    slave1: 6 rows, 1.05 ms
+    slave2: 6 rows, 1.09 ms
+    master: 1 rows, 2.16 ms
+    slave1: 1 rows, 1.07 ms
+    slave2: 1 rows, 1.07 ms
+    master: 1 rows, 1.08 ms
+    slave1: 1 rows, 1.08 ms
+    slave2: 1 rows, 1.08 ms
+    master: 5 rows, 11.76 ms
+    slave1: 5 rows, 10.63 ms
+    slave2: 5 rows, 10.63 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 3.54 ms
+  slave1: 3.31 ms
+  slave2: 3.10 ms
+
+  Rasio beban Master:Slave = 1:1.10
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-13 13:15:24.859600
+    master: 6 rows, 1.06 ms
+    slave1: 6 rows, 1.03 ms
+    slave2: 6 rows, 2.07 ms
+    master: 6 rows, 1.56 ms
+    slave1: 6 rows, 1.04 ms
+    slave2: 6 rows, 2.08 ms
+    master: 1 rows, 1.05 ms
+    slave1: 1 rows, 1.57 ms
+    slave2: 1 rows, 0.52 ms
+    master: 1 rows, 1.05 ms
+    slave1: 1 rows, 1.05 ms
+    slave2: 1 rows, 1.05 ms
+    master: 5 rows, 2.60 ms
+    slave1: 5 rows, 2.60 ms
+    slave2: 5 rows, 3.12 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.46 ms
+  slave1: 1.46 ms
+  slave2: 1.77 ms
+
+  Rasio beban Master:Slave = 1:0.91
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-13 13:21:18.167735
+    master: 6 rows, 3.13 ms
+    slave1: 6 rows, 1.57 ms
+    slave2: 6 rows, 1.57 ms
+    master: 6 rows, 1.57 ms
+    slave1: 6 rows, 1.03 ms
+    slave2: 6 rows, 1.03 ms
+    master: 1 rows, 2.08 ms
+    slave1: 1 rows, 1.07 ms
+    slave2: 1 rows, 1.07 ms
+    master: 1 rows, 1.57 ms
+    slave1: 1 rows, 1.04 ms
+    slave2: 1 rows, 0.52 ms
+    master: 5 rows, 1.05 ms
+    slave1: 5 rows, 1.03 ms
+    slave2: 5 rows, 2.67 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.88 ms
+  slave1: 1.15 ms
+  slave2: 1.37 ms
+
+  Rasio beban Master:Slave = 1:1.49
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-13 13:21:48.391391
+    master: 7 rows, 2.09 ms
+    slave1: 7 rows, 2.08 ms
+    slave2: 7 rows, 1.56 ms
+    master: 7 rows, 2.09 ms
+    slave1: 7 rows, 2.09 ms
+    slave2: 7 rows, 1.05 ms
+    master: 1 rows, 0.52 ms
+    slave1: 1 rows, 1.03 ms
+    slave2: 1 rows, 1.03 ms
+    master: 1 rows, 0.52 ms
+    slave1: 1 rows, 1.04 ms
+    slave2: 1 rows, 1.04 ms
+    master: 5 rows, 1.05 ms
+    slave1: 5 rows, 1.04 ms
+    slave2: 5 rows, 2.10 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.25 ms
+  slave1: 1.46 ms
+  slave2: 1.35 ms
+
+  Rasio beban Master:Slave = 1:0.89
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-13 13:23:03.678776
+    master: 8 rows, 1.05 ms
+    slave1: 8 rows, 2.60 ms
+    slave2: 8 rows, 1.57 ms
+    master: 8 rows, 2.12 ms
+    slave1: 8 rows, 3.18 ms
+    slave2: 8 rows, 2.12 ms
+    master: 1 rows, 2.10 ms
+    slave1: 1 rows, 1.05 ms
+    slave2: 1 rows, 1.05 ms
+    master: 1 rows, 1.60 ms
+    slave1: 1 rows, 0.54 ms
+    slave2: 1 rows, 1.07 ms
+    master: 5 rows, 1.58 ms
+    slave1: 5 rows, 2.64 ms
+    slave2: 5 rows, 1.63 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.69 ms
+  slave1: 2.00 ms
+  slave2: 1.49 ms
+
+  Rasio beban Master:Slave = 1:0.97
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-13 14:11:34.079459
+    master: 6 rows, 2.11 ms
+    slave1: 6 rows, 3.16 ms
+    slave2: 6 rows, 2.11 ms
+    master: 6 rows, 2.11 ms
+    slave1: 6 rows, 2.11 ms
+    slave2: 6 rows, 2.11 ms
+    master: 1 rows, 1.06 ms
+    slave1: 1 rows, 1.59 ms
+    slave2: 1 rows, 1.05 ms
+    master: 1 rows, 1.05 ms
+    slave1: 1 rows, 2.65 ms
+    slave2: 1 rows, 1.06 ms
+    master: 5 rows, 2.63 ms
+    slave1: 5 rows, 2.63 ms
+    slave2: 5 rows, 3.16 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.79 ms
+  slave1: 2.43 ms
+  slave2: 1.90 ms
+
+  Rasio beban Master:Slave = 1:0.83
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-16 14:22:08.132535
+    master: 6 rows, 2.11 ms
+    slave1: 6 rows, 2.62 ms
+    slave2: 6 rows, 1.05 ms
+    master: 6 rows, 1.61 ms
+    slave1: 6 rows, 1.06 ms
+    slave2: 6 rows, 1.08 ms
+    master: 1 rows, 1.58 ms
+    slave1: 1 rows, 1.06 ms
+    slave2: 1 rows, 1.06 ms
+    master: 1 rows, 1.57 ms
+    slave1: 1 rows, 1.05 ms
+    slave2: 1 rows, 1.57 ms
+    master: 5 rows, 2.63 ms
+    slave1: 5 rows, 1.58 ms
+    slave2: 5 rows, 1.56 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.90 ms
+  slave1: 1.47 ms
+  slave2: 1.26 ms
+
+  Rasio beban Master:Slave = 1:1.39
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-16 14:27:43.246851
+    master: 6 rows, 3.16 ms
+    slave1: 6 rows, 2.63 ms
+    slave2: 6 rows, 1.58 ms
+    master: 6 rows, 3.24 ms
+    slave1: 6 rows, 2.10 ms
+    slave2: 6 rows, 1.57 ms
+    master: 1 rows, 1.04 ms
+    slave1: 1 rows, 1.05 ms
+    slave2: 1 rows, 1.04 ms
+    master: 1 rows, 1.09 ms
+    slave1: 1 rows, 1.09 ms
+    slave2: 1 rows, 1.09 ms
+    master: 5 rows, 2.09 ms
+    slave1: 5 rows, 1.05 ms
+    slave2: 5 rows, 1.58 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 2.12 ms
+  slave1: 1.58 ms
+  slave2: 1.37 ms
+
+  Rasio beban Master:Slave = 1:1.44
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-16 14:35:49.568688
+    master: 6 rows, 2.59 ms
+    slave1: 6 rows, 1.04 ms
+    slave2: 0 rows, 1.04 ms
+    master: 11 rows, 2.63 ms
+    slave1: 11 rows, 1.06 ms
+    slave2: 0 rows, 1.06 ms
+    master: 1 rows, 1.57 ms
+    slave1: 1 rows, 0.52 ms
+    slave2: 1 rows, 1.05 ms
+    master: 1 rows, 2.11 ms
+    slave1: 1 rows, 1.05 ms
+    slave2: 1 rows, 0.53 ms
+    master: 5 rows, 1.57 ms
+    slave1: 5 rows, 1.04 ms
+    slave2: 0 rows, 1.04 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 2.09 ms
+  slave1: 0.94 ms
+  slave2: 0.94 ms
+
+  Rasio beban Master:Slave = 1:2.22
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-16 14:41:05.896072
+    master: 6 rows, 2.17 ms
+    slave1: 6 rows, 1.66 ms
+    slave2: 6 rows, 1.13 ms
+    master: 6 rows, 2.62 ms
+    slave1: 6 rows, 1.05 ms
+    slave2: 6 rows, 1.58 ms
+    master: 1 rows, 1.56 ms
+    slave1: 1 rows, 0.52 ms
+    slave2: 1 rows, 1.57 ms
+    master: 1 rows, 1.67 ms
+    slave1: 1 rows, 2.19 ms
+    slave2: 1 rows, 0.52 ms
+    master: 5 rows, 2.09 ms
+    slave1: 5 rows, 1.57 ms
+    slave2: 5 rows, 1.58 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 2.02 ms
+  slave1: 1.40 ms
+  slave2: 1.28 ms
+
+  Rasio beban Master:Slave = 1:1.51
+=== TEST 3: READ LOAD DISTRIBUTION ===
+Waktu: 2026-06-16 15:09:49.208886
+    master: 6 rows, 1.06 ms
+    slave1: 6 rows, 1.06 ms
+    slave2: 6 rows, 1.59 ms
+    master: 6 rows, 2.12 ms
+    slave1: 6 rows, 1.06 ms
+    slave2: 6 rows, 2.65 ms
+    master: 1 rows, 1.05 ms
+    slave1: 1 rows, 0.52 ms
+    slave2: 1 rows, 0.52 ms
+    master: 1 rows, 1.04 ms
+    slave1: 1 rows, 1.04 ms
+    slave2: 1 rows, 0.51 ms
+    master: 5 rows, 2.61 ms
+    slave1: 5 rows, 4.17 ms
+    slave2: 5 rows, 3.66 ms
+
+
+Ringkasan Latensi Rata-rata (ms):
+  master: 1.58 ms
+  slave1: 1.57 ms
+  slave2: 1.79 ms
+
+  Rasio beban Master:Slave = 1:0.94

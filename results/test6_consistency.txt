@@ -1,0 +1,105 @@
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-09 15:41:58.127139
+  master: users_checksum=4163218574, transaksi_checksum=1660486584
+  slave1: users_checksum=4163218574, transaksi_checksum=1660486584
+  slave2: users_checksum=4163218574, transaksi_checksum=1660486584
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-09 15:42:43.429381
+  master: users_checksum=4163218574, transaksi_checksum=1660486584
+  slave1: users_checksum=4163218574, transaksi_checksum=1660486584
+  slave2: users_checksum=4163218574, transaksi_checksum=1660486584
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-09 15:43:36.074458
+  master: users_checksum=3931103542, transaksi_checksum=3725009246
+  slave1: users_checksum=3931103542, transaksi_checksum=3725009246
+  slave2: users_checksum=3931103542, transaksi_checksum=3725009246
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-09 15:44:26.928478
+  master: users_checksum=3980288253, transaksi_checksum=793646755
+  slave1: users_checksum=3980288253, transaksi_checksum=793646755
+  slave2: users_checksum=3980288253, transaksi_checksum=793646755
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-12 16:55:10.929220
+  master: users_checksum=2242985210, transaksi_checksum=3671495610
+  slave1: users_checksum=2242985210, transaksi_checksum=3671495610
+  slave2: users_checksum=2242985210, transaksi_checksum=3671495610
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-13 13:15:26.294042
+  master: users_checksum=3586430859, transaksi_checksum=3200513068
+  slave1: users_checksum=3586430859, transaksi_checksum=3200513068
+  slave2: users_checksum=3586430859, transaksi_checksum=3200513068
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-13 13:21:19.783627
+  master: users_checksum=2231353635, transaksi_checksum=3407003230
+  slave1: users_checksum=2231353635, transaksi_checksum=3407003230
+  slave2: users_checksum=2231353635, transaksi_checksum=3407003230
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-13 13:21:49.781233
+  master: users_checksum=1703133854, transaksi_checksum=1366180192
+  slave1: users_checksum=1703133854, transaksi_checksum=1366180192
+  slave2: users_checksum=1703133854, transaksi_checksum=1366180192
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-13 13:23:05.110003
+  master: users_checksum=842148451, transaksi_checksum=1904056974
+  slave1: users_checksum=842148451, transaksi_checksum=1904056974
+  slave2: users_checksum=842148451, transaksi_checksum=1904056974
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-13 14:11:35.839624
+  master: users_checksum=1583897050, transaksi_checksum=1833445135
+  slave1: users_checksum=1583897050, transaksi_checksum=1833445135
+  slave2: users_checksum=1583897050, transaksi_checksum=1833445135
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-16 14:22:09.733436
+  master: users_checksum=3999606986, transaksi_checksum=429179802
+  slave1: users_checksum=3999606986, transaksi_checksum=429179802
+  slave2: users_checksum=3999606986, transaksi_checksum=429179802
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-16 14:27:44.803755
+  master: users_checksum=3077053927, transaksi_checksum=3066653293
+  slave1: users_checksum=3077053927, transaksi_checksum=3066653293
+  slave2: users_checksum=3077053927, transaksi_checksum=3066653293
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-16 14:35:51.020418
+  master: users_checksum=3057714925, transaksi_checksum=3626082527
+  slave1: users_checksum=3057714925, transaksi_checksum=3626082527
+  slave2: users_checksum=0, transaksi_checksum=0
+  Table users: TIDAK KONSISTEN [GAGAL]
+  Table transaksi: TIDAK KONSISTEN [GAGAL]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-16 14:41:07.348222
+  master: users_checksum=1194834826, transaksi_checksum=3212389338
+  slave1: users_checksum=1194834826, transaksi_checksum=3212389338
+  slave2: users_checksum=1194834826, transaksi_checksum=3212389338
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]
+=== TEST 6: DATA CONSISTENCY ===
+Waktu: 2026-06-16 15:09:50.803208
+  master: users_checksum=3128188984, transaksi_checksum=2716968626
+  slave1: users_checksum=3128188984, transaksi_checksum=2716968626
+  slave2: users_checksum=3128188984, transaksi_checksum=2716968626
+  Table users: KONSISTEN [OK]
+  Table transaksi: KONSISTEN [OK]

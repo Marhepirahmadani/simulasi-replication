@@ -1,0 +1,270 @@
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-09 15:41:56.996819
+  Rata-rata latensi (simulasi sinkron): 84.04 ms
+  Rata-rata latensi (simulasi asinkron): 21.74 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      84.04 ms  |
+  | Asinkron (tanpa) |      21.74 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:3.87       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 3.9x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-09 15:42:42.529537
+  Rata-rata latensi (simulasi sinkron): 75.91 ms
+  Rata-rata latensi (simulasi asinkron): 7.04 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      75.91 ms  |
+  | Asinkron (tanpa) |       7.04 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:10.79       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 10.8x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-09 15:43:35.197818
+  Rata-rata latensi (simulasi sinkron): 74.73 ms
+  Rata-rata latensi (simulasi asinkron): 6.16 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      74.73 ms  |
+  | Asinkron (tanpa) |       6.16 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.14       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.1x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-09 15:44:25.975332
+  Rata-rata latensi (simulasi sinkron): 82.07 ms
+  Rata-rata latensi (simulasi asinkron): 6.28 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      82.07 ms  |
+  | Asinkron (tanpa) |       6.28 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:13.08       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 13.1x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-12 16:55:10.161485
+  Rata-rata latensi (simulasi sinkron): 64.75 ms
+  Rata-rata latensi (simulasi asinkron): 6.08 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      64.75 ms  |
+  | Asinkron (tanpa) |       6.08 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:10.65       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 10.6x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-13 13:15:25.569077
+  Rata-rata latensi (simulasi sinkron): 61.83 ms
+  Rata-rata latensi (simulasi asinkron): 5.10 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      61.83 ms  |
+  | Asinkron (tanpa) |       5.10 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.13       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.1x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-13 13:21:18.975349
+  Rata-rata latensi (simulasi sinkron): 69.35 ms
+  Rata-rata latensi (simulasi asinkron): 5.67 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      69.35 ms  |
+  | Asinkron (tanpa) |       5.67 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.24       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.2x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-13 13:21:49.099723
+  Rata-rata latensi (simulasi sinkron): 57.87 ms
+  Rata-rata latensi (simulasi asinkron): 4.88 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      57.87 ms  |
+  | Asinkron (tanpa) |       4.88 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:11.87       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 11.9x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-13 13:23:04.425717
+  Rata-rata latensi (simulasi sinkron): 57.78 ms
+  Rata-rata latensi (simulasi asinkron): 4.79 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      57.78 ms  |
+  | Asinkron (tanpa) |       4.79 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.05       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.1x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-13 14:11:34.953567
+  Rata-rata latensi (simulasi sinkron): 75.00 ms
+  Rata-rata latensi (simulasi asinkron): 6.58 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      75.00 ms  |
+  | Asinkron (tanpa) |       6.58 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:11.41       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 11.4x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-16 13:55:04.411237
+  Rata-rata latensi (simulasi sinkron): 87.43 ms
+  Rata-rata latensi (simulasi asinkron): 7.16 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      87.43 ms  |
+  | Asinkron (tanpa) |       7.16 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.21       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.2x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-16 13:59:28.985061
+  Rata-rata latensi (simulasi sinkron): 82.55 ms
+  Rata-rata latensi (simulasi asinkron): 6.71 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      82.55 ms  |
+  | Asinkron (tanpa) |       6.71 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.30       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.3x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-16 14:22:08.938474
+  Rata-rata latensi (simulasi sinkron): 67.92 ms
+  Rata-rata latensi (simulasi asinkron): 5.26 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      67.92 ms  |
+  | Asinkron (tanpa) |       5.26 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.92       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.9x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-16 14:27:44.057937
+  Rata-rata latensi (simulasi sinkron): 63.23 ms
+  Rata-rata latensi (simulasi asinkron): 5.75 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      63.23 ms  |
+  | Asinkron (tanpa) |       5.75 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:10.99       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 11.0x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-16 14:32:31.569446
+  Rata-rata latensi (simulasi sinkron): 58.85 ms
+  Rata-rata latensi (simulasi asinkron): 4.73 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      58.85 ms  |
+  | Asinkron (tanpa) |       4.73 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.45       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.4x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-16 14:35:50.312219
+  Rata-rata latensi (simulasi sinkron): 60.71 ms
+  Rata-rata latensi (simulasi asinkron): 4.61 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      60.71 ms  |
+  | Asinkron (tanpa) |       4.61 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:13.16       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 13.2x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-16 14:41:06.631348
+  Rata-rata latensi (simulasi sinkron): 60.34 ms
+  Rata-rata latensi (simulasi asinkron): 4.98 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      60.34 ms  |
+  | Asinkron (tanpa) |       4.98 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.11       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.1x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
+=== TEST 5: PERFORMANCE BENCHMARK ===
+Waktu: 2026-06-16 15:09:49.992518
+  Rata-rata latensi (simulasi sinkron): 69.41 ms
+  Rata-rata latensi (simulasi asinkron): 5.68 ms
+  +------------------+------------------+
+  | Metode           | Latensi Rata-rata |
+  +------------------+------------------+
+  | Sinkron (verif)  |      69.41 ms  |
+  | Asinkron (tanpa) |       5.68 ms  |
+  +------------------+------------------+
+  | Rasio            | 1:12.22       |
+  +------------------+------------------+
+
+  Kesimpulan: Replikasi asinkron 12.2x lebih cepat
+  karena tidak menunggu konfirmasi dari Slave.
